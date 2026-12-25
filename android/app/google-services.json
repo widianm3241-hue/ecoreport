@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "231097371655",
+    "project_id": "ecoreport-ebd08",
+    "storage_bucket": "ecoreport-ebd08.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:231097371655:android:73bc118d37d5d389df2ea2",
+        "android_client_info": {
+          "package_name": "com.example.ecoreport"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAk-4UnKTh1HpsgH7MUOkdN8ywXBk9WYRA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

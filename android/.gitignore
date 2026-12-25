@@ -1,0 +1,12 @@
+# File rahasia Android
+**/key.properties
+**/*.jks
+**/*.keystore
+
+# File environment
+**/.env
+**/.env.*
+
+# File build sementara
+build/
+.dart_tool/
